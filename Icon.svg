@@ -1,28 +1,43 @@
-Продолжаем! 🌸
-
-Если ты уже открыла страницу создания файла, делай так:
-
-1. В верхнем поле имени файла напиши:
-
-icon.svg
-
-2. Ниже должно быть большое поле для кода.
-3. Скопируй туда этот код целиком:
 
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-<defs>
-<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-<stop offset="0%" stop-color="#ffe4f1"/>
-<stop offset="100%" stop-color="#c9b5f5"/>
-</linearGradient>
-</defs>
-<rect width="512" height="512" rx="110" fill="url(#bg)"/>
-<circle cx="256" cy="145" r="85" fill="#fff" opacity=".35"/>
-<path d="M110 245 Q256 160 402 245" fill="none" stroke="#fff" stroke-width="8" opacity=".8"/>
-<text x="256" y="280" text-anchor="middle" font-size="66" fill="#754b9e">♫</text>
-<text x="256" y="355" text-anchor="middle" font-size="48" font-weight="bold" fill="#68418f">Голос</text>
-<text x="256" y="415" text-anchor="middle" font-size="48" font-weight="bold" fill="#68418f">в форме</text>
-<path d="M145 445 Q256 480 367 445" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#172b61"/>
+      <stop offset="55%" stop-color="#37316f"/>
+      <stop offset="100%" stop-color="#171b43"/>
+    </linearGradient>
+    <linearGradient id="flower" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e4f8ff"/>
+      <stop offset="55%" stop-color="#b9c9ff"/>
+      <stop offset="100%" stop-color="#c5a5f5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+
+  <circle cx="256" cy="256" r="190" fill="none"
+    stroke="#b8dfff" stroke-opacity=".16" stroke-width="3"/>
+
+  <g fill="url(#flower)" stroke="#f0eaff" stroke-opacity=".7" stroke-width="3">
+    <ellipse cx="256" cy="172" rx="35" ry="76"/>
+    <ellipse cx="256" cy="172" rx="35" ry="76" transform="rotate(60 256 256)"/>
+    <ellipse cx="256" cy="172" rx="35" ry="76" transform="rotate(120 256 256)"/>
+    <ellipse cx="256" cy="172" rx="35" ry="76" transform="rotate(180 256 256)"/>
+    <ellipse cx="256" cy="172" rx="35" ry="76" transform="rotate(240 256 256)"/>
+    <ellipse cx="256" cy="172" rx="35" ry="76" transform="rotate(300 256 256)"/>
+  </g>
+
+  <circle cx="256" cy="256" r="34" fill="#fff1c9"/>
+  <circle cx="256" cy="256" r="17" fill="#f3c878"/>
+
+  <path d="M322 105v205c0 34-23 55-55 55-24 0-40-14-40-34 0-24 22-40 50-40 10 0 19 2 27 6V160l88-21v158"
+    fill="none" stroke="#ffffff" stroke-width="17"
+    stroke-linecap="round" stroke-linejoin="round"/>
+
+  <g fill="#b9eaff">
+    <circle cx="127" cy="145" r="7"/>
+    <circle cx="385" cy="365" r="6"/>
+    <circle cx="143" cy="382" r="5"/>
+  </g>
 </svg>
 
-Пока не нажимай Commit changes. Напиши мне, когда вставишь код. 💗
