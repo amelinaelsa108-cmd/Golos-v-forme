@@ -1,26 +1,31 @@
+
 <!doctype html>
 <html lang="ru">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#fff0f7">
-  <meta name="description" content="Нежный вокальный тренажёр: распевки, дыхание и музыкальные упражнения.">
+  <meta name="theme-color" content="#10152f">
+  <meta name="description" content="Голос в форме. Нежная музыкальная тренировка: распевки, дыхание и упражнения для голоса.">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="Icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
-  <title>Голос в форме 🌸</title>
+  <title>Голос в форме</title>
 </head>
 <body>
   <main class="app">
+
     <header class="hero">
-      <div class="eyebrow">✿ ТВОЯ МУЗЫКАЛЬНАЯ ПАУЗА ✿</div>
-      <div class="mascot" aria-hidden="true">🎀🎵</div>
+      <div class="eyebrow">✧ ТВОЯ МУЗЫКАЛЬНАЯ ПАУЗА ✧</div>
+
+      <div class="mascot" aria-hidden="true">♫ ✿ ♫</div>
+
       <h1>Голос в форме</h1>
       <p>Дыши · Распевайся · Сияй</p>
     </header>
 
     <section class="card">
-      <h2>🌷 Сколько будем заниматься?</h2>
+      <h2>✧ Сколько будем заниматься?</h2>
+
       <div class="durations" id="durations">
         <button class="selected" data-min="5">5 мин</button>
         <button data-min="10">10 мин</button>
@@ -29,47 +34,71 @@
         <button data-min="25">25 мин</button>
         <button data-min="30">30 мин</button>
       </div>
+
       <div class="timer" id="clock">05:00</div>
       <p class="status" id="status">Твой голос ждёт! ✨</p>
+
       <div class="actions">
-        <button class="primary" id="start">Начать 🌸</button>
+        <button class="primary" id="start">Начать ✧</button>
         <button id="reset" aria-label="Сбросить таймер">↻</button>
       </div>
     </section>
 
     <section class="card">
-      <h2>🎼 Выбери упражнение</h2>
+      <h2>♫ Выбери упражнение</h2>
+
       <div class="exercise-grid" id="exercises">
         <button class="selected" data-ex="breath">🌬️ Дыхание</button>
-        <button data-ex="lip">💋 Губная трель</button>
-        <button data-ex="scale">🎹 Гамма</button>
-        <button data-ex="arp">🎶 Арпеджио</button>
-        <button data-ex="hum" class="wide">🌸 Мягкое мычание</button>
+        <button data-ex="lip">♫ Губная трель</button>
+        <button data-ex="scale">🎼 Гамма</button>
+        <button data-ex="arp">♪ Арпеджио</button>
+        <button data-ex="hum" class="wide">✿ Мягкое мычание</button>
       </div>
+
       <div class="exercise-info">
         <h3 id="ex-title">🌬️ Дыхание</h3>
-        <p id="ex-desc">Спокойный вдох через нос и мягкий выдох на «с-с-с». Не выдыхай через силу.</p>
+
+        <p id="ex-desc">
+          Спокойный вдох через нос и мягкий выдох на «с-с-с».
+          Не выдыхай через силу.
+        </p>
+
         <button class="primary full" id="play">▶ Послушать ноты</button>
         <button class="full" id="stop">■ Остановить</button>
-        <p class="notes" id="notes">Для дыхания ноты не нужны 🌷</p>
+
+        <p class="notes" id="notes">
+          Для дыхания ноты не нужны ✧
+        </p>
       </div>
     </section>
 
     <section class="card">
-      <h2>🎹 Настроим звучание</h2>
+      <h2>♫ Настроим звучание</h2>
+
       <label for="key">Начальная нота</label>
       <select id="key">
-        <option value="60">До 4</option><option value="62">Ре 4</option>
-        <option value="64">Ми 4</option><option value="65">Фа 4</option>
-        <option value="67">Соль 4</option><option value="69">Ля 4</option>
+        <option value="60">До 4</option>
+        <option value="62">Ре 4</option>
+        <option value="64">Ми 4</option>
+        <option value="65">Фа 4</option>
+        <option value="67">Соль 4</option>
+        <option value="69">Ля 4</option>
         <option value="57">Ля 3</option>
       </select>
-      <label for="speed">Скорость: <span id="speed-label">Медленно</span></label>
+
+      <label for="speed">
+        Скорость: <span id="speed-label">Медленно</span>
+      </label>
       <input id="speed" type="range" min="1" max="3" value="1">
     </section>
 
-    <footer>🌸 Пой в комфортной тесситуре. Не форсируй звук. При боли или напряжении остановись.</footer>
+    <footer>
+      ✿ Пой в комфортной тесситуре. Не форсируй звук.
+      При боли или напряжении остановись. ✿
+    </footer>
+
   </main>
+
   <script src="app.js"></script>
 </body>
 </html>
